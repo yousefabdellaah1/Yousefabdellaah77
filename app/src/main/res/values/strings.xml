@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BERMUDA</string>
+    <string name="tagline">Your time. Your space. Your calm.</string>
+    <string name="audio_channel_name">Ambient Audio Playback</string>
+    <string name="audio_channel_desc">Controls for BERMUDA ambient sound mixer running in the background</string>
+    <string name="notification_playing">Ambient mix playing</string>
+    <string name="notification_paused">Ambient mix paused</string>
+</resources>

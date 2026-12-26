@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keepclassmembers class com.bermuda.app.core.model.** { *; }
+-keepclassmembers class com.bermuda.app.data.local.** { *; }

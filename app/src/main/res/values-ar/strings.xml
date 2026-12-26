@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BERMUDA</string>
+    <string name="tagline">وقتك. مساحتك. هدوؤك.</string>
+    <string name="audio_channel_name">تشغيل الأصوات المحيطة</string>
+    <string name="audio_channel_desc">التحكم في أصوات BERMUDA المحيطة التي تعمل في الخلفية</string>
+    <string name="notification_playing">الأصوات المحيطة قيد التشغيل</string>
+    <string name="notification_paused">الأصوات المحيطة متوقفة مؤقتًا</string>
+</resources>
